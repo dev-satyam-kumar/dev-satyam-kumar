@@ -1,19 +1,5 @@
 <div align="center">
-
-# 👋 Hi, I'm Satyam Kumar Kewat
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=B.Tech+CSE+Core+Student+%F0%9F%8E%93;Web+Development+Enthusiast+%F0%9F%92%BB;Flutter+Explorer+%F0%9F%93%B1;Future+Software+Developer+%F0%9F%9A%80;Learning+%E2%80%A2+Building+%E2%80%A2+Growing+%F0%9F%94%A5" alt="Typing SVG" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Satyam%20Kumar%20Kewat&fontSize=40&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%"/>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&logo=github&label=Followers&color=181717" alt="GitHub Followers"/>
-</p>
-
-</div>
-
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Welcome%20to%20my%20Profile&fontSize=40&fontAlignY=35&animation=scaleIn&fontColor=ffffff" width="100%"/>
 
 <div align="center">
 
